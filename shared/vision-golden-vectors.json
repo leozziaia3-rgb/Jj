@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "description": "Shared cross-platform golden vectors for GestoCam 21-landmark classification and interaction kinematics (TypeScript + Kotlin).",
+  "poseVectors": [
+    {
+      "name": "open_palm_neutral",
+      "primaryHandSide": "Izq.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.44, "y": 0.64, "z": 0.0 },
+        { "x": 0.40, "y": 0.58, "z": 0.0 },
+        { "x": 0.36, "y": 0.53, "z": 0.0 },
+        { "x": 0.32, "y": 0.48, "z": 0.0 },
+        { "x": 0.45, "y": 0.54, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.52, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.55, "y": 0.54, "z": 0.0 },
+        { "x": 0.555, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.39, "z": 0.0 },
+        { "x": 0.565, "y": 0.33, "z": 0.0 },
+        { "x": 0.59, "y": 0.57, "z": 0.0 },
+        { "x": 0.60, "y": 0.50, "z": 0.0 },
+        { "x": 0.61, "y": 0.45, "z": 0.0 },
+        { "x": 0.62, "y": 0.40, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Palma neutra (lista)",
+        "isOpenPalmNeutral": true,
+        "isTwoFingersTogether": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false,
+        "minFingerCount": 4
+      }
+    },
+    {
+      "name": "fist_grab",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.44, "y": 0.50, "z": 0.0 },
+        { "x": 0.44, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.52, "z": 0.0 },
+        { "x": 0.44, "y": 0.57, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.44, "z": 0.0 },
+        { "x": 0.50, "y": 0.51, "z": 0.0 },
+        { "x": 0.50, "y": 0.56, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "FIST_GRAB",
+        "staticPoseLabel": "Puño cerrado",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false,
+        "exactFingerCount": 0
+      }
+    },
+    {
+      "name": "two_fingers_together",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Dos dedos juntos",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": true,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": true,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "peace_v",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.42, "y": 0.44, "z": 0.0 },
+        { "x": 0.39, "y": 0.37, "z": 0.0 },
+        { "x": 0.36, "y": 0.30, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.52, "y": 0.43, "z": 0.0 },
+        { "x": 0.55, "y": 0.36, "z": 0.0 },
+        { "x": 0.58, "y": 0.29, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "PEACE_V",
+        "staticPoseLabel": "Dos dedos (V)",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": true,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "three_fingers",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.55, "y": 0.50, "z": 0.0 },
+        { "x": 0.555, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.39, "z": 0.0 },
+        { "x": 0.565, "y": 0.33, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "THREE_FINGERS",
+        "staticPoseLabel": "Tres dedos",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "only_index_wand",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.44, "z": 0.0 },
+        { "x": 0.50, "y": 0.51, "z": 0.0 },
+        { "x": 0.50, "y": 0.56, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Índice (varita)",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isOnlyIndexExtended": true,
+        "isTwoFingerWand": false,
+        "isPinched": false
+      }
+    }
+  ],
+  "kinematicsVectors": {
+    "swipeRightSamples": [
+      { "x": 0.20, "y": 0.50, "nowMs": 100 },
+      { "x": 0.42, "y": 0.50, "nowMs": 180 },
+      { "x": 0.65, "y": 0.50, "nowMs": 260 }
+    ],
+    "reboundLeftSamples": [
+      { "x": 0.64, "y": 0.50, "nowMs": 360 },
+      { "x": 0.42, "y": 0.50, "nowMs": 440 },
+      { "x": 0.18, "y": 0.50, "nowMs": 520 }
+    ]
+  }
+}
